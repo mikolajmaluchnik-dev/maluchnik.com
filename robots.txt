@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mikolajmaluchnik.com/sitemap.xml
+Sitemap: https://mikolajmaluchnik.netlify.app/sitemap.xml
