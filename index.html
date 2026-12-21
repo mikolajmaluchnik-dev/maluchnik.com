@@ -6,6 +6,16 @@
 <title>Mikołaj Maluchnik — fotografia</title>
 <meta name="claude:search" content="Dwujęzyczne (PL/EN) portfolio fotografa prasowego: ekran startowy z animowanymi zdjęciami, lista projektów z dużymi fotografiami, strony projektów z galerią i podglądem pełnoekranowym, sekcje O mnie i Współpraca z logotypami oraz formularz kontaktowy do zamawiania zdjęć. Ciemny, minimalistyczny styl w duchu stron reżyserów i fotografów.">
 <meta name="description" content="Mikołaj Maluchnik — fotograf prasowy. Portret, reportaż, zdjęcia dla redakcji i marek.">
+<link rel="canonical" href="https://maluchnik.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://maluchnik.com/">
+<meta property="og:title" content="Mikołaj Maluchnik — fotografia">
+<meta property="og:description" content="Fotograf prasowy. Portret, reportaż, zdjęcia dla redakcji i marek.">
+<meta property="og:image" content="https://maluchnik.com/img/portret-cover.jpg">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:locale:alternate" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Mikołaj Maluchnik","jobTitle":"Fotograf prasowy","url":"https://maluchnik.com/","image":"https://maluchnik.com/img/about.jpg","email":"mailto:mikolaj.maluchnik@gmail.com","sameAs":["https://www.instagram.com/mikolaj_maluchnik/"],"alumniOf":"Akademia Fotografii","knowsAbout":["fotografia prasowa","portret","reportaż"]}</script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -279,7 +289,7 @@ const T = {
     o1:"Zdjęcia do publikacji",o2:"Sesja portretowa",o3:"Reportaż / wydarzenie",o4:"Zdjęcia dla marki",o5:"Licencja na zdjęcie",o6:"Inne",
     fSend:"Wyślij zapytanie →",fNote:"Odpowiadam na każde zapytanie. Twoje dane służą tylko do odpowiedzi.",
     sending:"Wysyłam…",ok:"Dziękuję! Wiadomość dotarła — odezwę się wkrótce.",err:"Nie udało się wysłać. Napisz bezpośrednio: mikolaj.maluchnik@gmail.com",
-    req:"Uzupełnij imię, poprawny e-mail i wiadomość.",top:"Do góry ↑",close:"Zamknij ✕",view:"Zobacz projekt →",next:"Następny projekt",
+    req:"Uzupełnij imię, poprawny e-mail i wiadomość.",top:"Do góry ↑",close:"Zamknij ✕",view:"Zobacz →",next:"Następny projekt",
     title:"Mikołaj Maluchnik — fotografia",desc:"Mikołaj Maluchnik — fotograf prasowy. Portret, reportaż, zdjęcia dla redakcji i marek."},
   en:{nWork:"Work",nAbout:"About",nContact:"Contact",tagline:"Press photography. Portraits. Reportage.",clients:"Worked with",
     abH1:"Press photography.",abH2:"People, places, events.",
@@ -291,7 +301,7 @@ const T = {
     o1:"Editorial / press",o2:"Portrait session",o3:"Reportage / event",o4:"Brand photography",o5:"Image licensing",o6:"Other",
     fSend:"Send enquiry →",fNote:"I reply to every enquiry. Your details are used only to get back to you.",
     sending:"Sending…",ok:"Thank you! Your message is in — I'll be in touch soon.",err:"Sending failed. Email me directly: mikolaj.maluchnik@gmail.com",
-    req:"Please add your name, a valid email and a message.",top:"Back to top ↑",close:"Close ✕",view:"View project →",next:"Next project",
+    req:"Please add your name, a valid email and a message.",top:"Back to top ↑",close:"Close ✕",view:"View →",next:"Next project",
     title:"Mikołaj Maluchnik — photography",desc:"Mikołaj Maluchnik — press photographer. Portraits, reportage, photography for publications and brands."}
 };
 
@@ -315,11 +325,10 @@ const PROJECTS = [
   {slug:"barwy-ochronne", title:{pl:"Barwy ochronne",en:"Barwy ochronne"},
    photos:(()=>{const a=im('barwy'),i=a.findIndex(x=>x.f==='barwy-8-barwy-ochronne');return [a[i],...a.filter((_,j)=>j!==i)]})(), cover:["barwy-8-barwy-ochronne"]},
   {slug:"portret", title:{pl:"Portret",en:"Portraits"},
-   sub:{pl:"OKO.press, VICE, NOISEY, New Balance",en:"OKO.press, VICE, NOISEY, New Balance"},
+   sub:{pl:"OKO.press, VICE, NOISEY, Tygodnik Powszechny, Polityka",en:"OKO.press, VICE, NOISEY, Tygodnik Powszechny, Polityka"},
    text:{pl:"Portrety dla redakcji i marek.",en:"Portraits for publications and brands."},
    photos:im('portret').filter(p=>p.f!=='portret-dsc-7173').map(p=>p.f==='portret-img-5646'?{...p,cap:'Michał Kęmpa',client:'VICE'}:p), cover:["portret-cover"]},
   {slug:"portret-studio", title:{pl:"Portret, studio",en:"Studio portraits"},
-   sub:{pl:"Studio Las dla OKO.press",en:"Studio Las for OKO.press"},
    text:{pl:"Portrety dla OKO.press, zrealizowane w studiu Las.",en:"Portraits for OKO.press, shot at Studio Las."},
    photos:im('studio'), cover:["studio-7-daniel-flis","studio-12-agata-szczesniak","studio-3-piotr-pacewicz"]}
 ];
